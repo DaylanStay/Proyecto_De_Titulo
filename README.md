@@ -15,7 +15,7 @@ Un proyecto de investigación para la extracción, consolidación y análisis cu
 
 - **Python 3.10+**
 - **Httpx** - Cliente HTTP asíncrono moderno.
-- [cite_start]**BeautifulSoup4** - Parsing y extracción de HTML.
+- **BeautifulSoup4** - Parsing y extracción de HTML.
 - **Pandas & NumPy** - Manipulación y análisis de datos.
 - **SciPy** - Cálculos estadísticos avanzados y regresiones.
 - **XlsxWriter** - Exportación de reportes a Excel con formato.
