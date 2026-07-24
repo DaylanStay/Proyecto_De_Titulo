@@ -6,7 +6,7 @@ Un proyecto de investigación para la extracción, consolidación y análisis cu
 
 - **Scraping Asíncrono**: Implementación de alto rendimiento usando `httpx` y `asyncio` para la recolección veloz de datos.
 - **Gestión Inteligente de Peticiones**: Sistema de *retries*, *backoff* exponencial y rotación de *User-Agents* para minimizar bloqueos (403/429).
-- [cite_start]**Extracción Bilingüe**: Capacidad para detectar y extraer reseñas tanto en español como en inglés, unificando duplicados.
+- **Extracción Bilingüe**: Capacidad para detectar y extraer reseñas tanto en español como en inglés, unificando duplicados.
 - **Análisis Cuantitativo**: Módulo integrado para generar estadísticas descriptivas, correlaciones, regresiones lineales y detección de tópicos en comentarios.
 - **Persistencia de Datos**: Sistema de guardado incremental en JSON consolidado para evitar pérdida de datos.
 - **Exportación Flexible**: Generación de reportes finales en Excel (.xlsx) y CSV organizados por región.
