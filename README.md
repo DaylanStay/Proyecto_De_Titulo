@@ -87,7 +87,7 @@ El script de análisis cuantitativo genera información sobre:
 ## Limitaciones
 
 - El código se proporciona "tal cual" sin garantías.
-- El autores no se responsabilizan por bloqueos de IP o acciones legales derivadas del uso indebido.
+- El autor no se responsabiliza por bloqueos de IP o acciones legales derivadas del uso indebido.
 - Debido a las modificaciones constantes de la seguridad del sitio TripAdvisor, es posible que la extracción deje de funcionar y requiera una actualización de los selectores utilizados para la extracción de atracciones y reseñas.
 - Al momento de generar un reporte cuantitativo, este puede tomar más de 20 minutos, debido al tamaño del archivo a trabajar.
 - Un uso constante genera bloqueos, a tal punto de quedar inutilizable.
