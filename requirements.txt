@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+pandas
+fake-useragent
+openpyxl
+httpx
+numpy
+xlsxwriter
+scipy
+tabulate
